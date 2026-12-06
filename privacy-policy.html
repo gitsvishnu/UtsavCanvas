@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — UtsavCanvas</title>
+  <style>
+    :root {
+      color-scheme: light;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #faf6ff;
+      color: #1f1233;
+      line-height: 1.65;
+    }
+    header {
+      background: linear-gradient(135deg, #230d3a, #6a0f49);
+      color: #fff7e6;
+      padding: 36px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 28px;
+      color: #ffe08a;
+    }
+    header p {
+      margin: 0;
+      font-size: 14px;
+      opacity: 0.9;
+    }
+    main {
+      max-width: 820px;
+      margin: 28px auto;
+      padding: 28px 24px;
+      background: #ffffff;
+      border-radius: 14px;
+      box-shadow: 0 8px 28px rgba(35, 13, 58, 0.08);
+    }
+    h2 {
+      color: #6a0f49;
+      margin-top: 26px;
+      font-size: 19px;
+      border-bottom: 1px solid #efe4fa;
+      padding-bottom: 6px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    code {
+      background: #f3e8ff;
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+    footer {
+      text-align: center;
+      font-size: 13px;
+      color: #6b5b82;
+      padding: 18px 16px 34px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>UtsavCanvas — Privacy Policy</h1>
+    <p>Package ID: com.utsavcanvas.app • Effective Date: December 7, 2026</p>
+  </header>
+
+  <main>
+    <p>
+      This Privacy Policy explains how <strong>UtsavCanvas</strong> (“we”, “our”, or “the App”)
+      handles information when you use our Android mobile application and web services.
+    </p>
+
+    <h2>1. Photos &amp; On-Device AI Processing</h2>
+    <ul>
+      <li>
+        <strong>100% Local Processing:</strong> When you select photos from your device to place
+        into event banners, leader hierarchies, or wisher slots, all image rendering, cropping,
+        feathering, and AI background removal (<code>@imgly/background-removal</code> WebAssembly)
+        run locally on your device.
+      </li>
+      <li>
+        <strong>No Server Upload:</strong> We do not upload, store, or transmit your personal photos
+        or exported banners to our servers.
+      </li>
+      <li>
+        <strong>Temporary Export Cache:</strong> When you tap <em>Export &amp; Share</em>, the
+        generated PNG image is temporarily written to your device’s local app cache solely to open
+        the Android share sheet (e.g., WhatsApp or Instagram).
+      </li>
+    </ul>
+
+    <h2>2. Local Preferences &amp; Custom Templates</h2>
+    <p>
+      Your sender name, city, selected UI/banner language, unlocked template/layout flags, and
+      custom-created templates are stored strictly locally on your device using Android
+      <code>SharedPreferences</code> (via Capacitor Preferences). Uninstalling the app or clearing
+      app data permanently removes this local data.
+    </p>
+
+    <h2>3. Optional Gemini AI Features</h2>
+    <p>
+      UtsavCanvas includes an on-device semantic template and wish generator that works offline
+      without any account or API key. If you voluntarily enter your own Google Gemini API key in
+      Profile Settings, your custom banner/wish text prompt is sent directly from your device to
+      Google’s Gemini API under Google’s API Terms and Privacy Policy. We never collect or store
+      your API key on external servers.
+    </p>
+
+    <h2>4. Advertising &amp; Google AdMob (<code>AD_ID</code>)</h2>
+    <p>
+      UtsavCanvas uses <strong>Google AdMob</strong> to display Banner, Interstitial, Rewarded,
+      and Rewarded Interstitial advertisements so core features remain free.
+    </p>
+    <ul>
+      <li>
+        Google AdMob and its mediation partners may collect and process device identifiers
+        (including the Android Advertising ID via <code>com.google.android.gms.permission.AD_ID</code>),
+        IP address, and ad interaction data for ad delivery, frequency capping, fraud prevention,
+        and measurement.
+      </li>
+      <li>
+        Where required by regional law (such as EEA/UK), UtsavCanvas presents Google’s User
+        Messaging Platform (UMP) consent dialog before serving personalized ads.
+      </li>
+      <li>
+        Learn more about how Google uses data at
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">
+          Google Privacy &amp; Terms
+        </a>.
+      </li>
+    </ul>
+
+    <h2>5. Third-Party Fonts</h2>
+    <p>
+      The App loads regional calligraphy and Indic typefaces from Google Fonts so Devanagari,
+      Gujarati, Tamil, Telugu, Kannada, and Bengali scripts render accurately.
+    </p>
+
+    <h2>6. Children’s Privacy</h2>
+    <p>
+      UtsavCanvas is intended for general audiences aged <strong>13 and above</strong> and does
+      not knowingly collect personal information from children under 13.
+    </p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy from time to time. Any updates will be reflected on this
+      page with an updated effective date.
+    </p>
+
+    <h2>8. Contact Us</h2>
+    <p>
+      If you have questions or requests regarding this Privacy Policy, please contact us at:<br />
+      <strong>Email:</strong> support@utsavcanvas.app
+    </p>
+  </main>
+
+  <footer>
+    &copy; 2026 UtsavCanvas. All rights reserved.
+  </footer>
+</body>
+</html>
