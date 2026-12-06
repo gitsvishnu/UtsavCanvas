@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">UtsavCanvas</string>
+    <string name="title_activity_main">UtsavCanvas</string>
+    <string name="package_name">com.utsavcanvas.app</string>
+    <string name="custom_url_scheme">com.utsavcanvas.app</string>
+</resources>

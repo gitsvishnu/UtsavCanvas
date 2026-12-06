@@ -1,0 +1,676 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Noto Sans Devanagari', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    sans-serif;
+  background-color: #160926;
+  color: #faf5ff;
+}
+
+.utsav-header-toolbar {
+  --background: linear-gradient(120deg, #2a0a3d, #4c0d43);
+  --color: #fff7e6;
+  padding: 4px 8px;
+}
+
+.utsav-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.utsav-brand-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.utsav-brand-icon {
+  color: #ffb703;
+  font-size: 20px;
+}
+
+.utsav-brand-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  color: #ffe59e;
+}
+
+.utsav-brand-subtitle {
+  margin: 2px 0 0;
+  font-size: 11.5px;
+  color: #e9d5ff;
+  opacity: 0.85;
+}
+
+.utsav-ui-lang-pill {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 183, 3, 0.38);
+  border-radius: 999px;
+  padding: 0 10px;
+  font-size: 12px;
+  color: #ffe59e;
+}
+
+.utsav-ui-lang-pill ion-select {
+  --padding-top: 4px;
+  --padding-bottom: 4px;
+  font-size: 12px;
+  min-height: 28px;
+}
+
+.utsav-gallery-content {
+  --background: #160926;
+}
+
+.utsav-profile-strip {
+  margin: 12px 14px 8px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(106, 15, 73, 0.72), rgba(45, 15, 74, 0.9));
+  border: 1px solid rgba(255, 183, 3, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.utsav-profile-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.utsav-profile-avatar {
+  font-size: 32px;
+  color: #ffb703;
+}
+
+.utsav-profile-label {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #ffd166;
+}
+
+.utsav-profile-value {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.utsav-section-block {
+  margin: 8px 0 4px;
+}
+
+.utsav-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 16px 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #e9d5ff;
+}
+
+.utsav-section-hint {
+  color: #ffb703;
+}
+
+.utsav-scroll-row {
+  display: flex;
+  overflow-x: auto;
+  padding: 2px 12px;
+  gap: 6px;
+  scrollbar-width: none;
+}
+
+.utsav-scroll-row::-webkit-scrollbar {
+  display: none;
+}
+
+.utsav-lang-chip,
+.utsav-occasion-chip {
+  flex-shrink: 0;
+  font-weight: 600;
+}
+
+.utsav-gallery-hint {
+  margin: 8px 16px 10px;
+  font-size: 12px;
+  color: #cbb6e2;
+}
+
+.utsav-template-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  padding: 0 14px 16px;
+}
+
+@media (min-width: 700px) {
+  .utsav-template-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+.utsav-template-card {
+  background: #23103a;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 8px;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.15s ease;
+}
+
+.utsav-template-card:active {
+  transform: scale(0.97);
+}
+
+.utsav-card-preview {
+  position: relative;
+  border-radius: 12px;
+  border: 1.5px solid;
+  padding: 10px 8px 34px;
+  min-height: 218px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.utsav-card-top-row {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4px;
+}
+
+.utsav-card-occasion-pill {
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 2px 7px;
+  border-radius: 999px;
+}
+
+.utsav-card-headline {
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.2;
+  margin-top: 8px;
+}
+
+.utsav-card-photo-badge {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: 1.5px dashed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10.5px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.85);
+  background: rgba(255, 255, 255, 0.08);
+  margin: 8px 0;
+}
+
+.utsav-card-recipient {
+  font-size: 11px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.utsav-card-footer {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 5px 6px;
+  font-size: 10px;
+  font-weight: 700;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.utsav-card-meta {
+  padding: 8px 4px 2px;
+}
+
+.utsav-card-title {
+  font-size: 13px;
+  font-weight: 700;
+  color: #fff5ea;
+}
+
+.utsav-card-sub {
+  font-size: 11px;
+  color: #b79fd6;
+}
+
+/* ==================== EDITOR PAGE ==================== */
+.utsav-editor-content {
+  --background: #120720;
+}
+
+.utsav-editor-top-controls {
+  padding: 8px 12px 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.utsav-editor-lang-bar {
+  display: flex;
+  overflow-x: auto;
+  gap: 4px;
+  scrollbar-width: none;
+}
+
+.utsav-editor-lang-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.utsav-mini-chip {
+  height: 28px;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.utsav-canvas-area {
+  padding: 8px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.utsav-bg-progress {
+  width: 90%;
+  max-width: 340px;
+  margin-top: 8px;
+}
+
+.utsav-bg-progress-label {
+  font-size: 11.5px;
+  color: #ffd166;
+  margin-bottom: 4px;
+  text-align: center;
+}
+
+.utsav-photo-mode-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 4px 12px 8px;
+}
+
+.utsav-cutout-pills {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.utsav-editor-action-dock {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 6px 14px 14px;
+}
+
+.utsav-ai-studio-cta {
+  margin: 6px 14px 8px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(217, 72, 15, 0.28), rgba(106, 15, 73, 0.65));
+  border: 1px solid rgba(255, 183, 3, 0.48);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.utsav-ai-cta-title {
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #ffe59e;
+}
+
+.utsav-ai-cta-sub {
+  font-size: 11px;
+  color: #f3e8ff;
+  opacity: 0.9;
+  margin-top: 2px;
+}
+
+.utsav-template-card-wrap {
+  position: relative;
+}
+
+.utsav-custom-delete-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  z-index: 4;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(0, 0, 0, 0.65);
+  color: #ff8585;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.utsav-wisher-bg-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  background: rgba(255, 183, 3, 0.18);
+  border: 1px solid rgba(255, 183, 3, 0.45);
+  color: #ffe59e;
+  border-radius: 999px;
+  padding: 2px 6px;
+  font-size: 9px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.utsav-wisher-bg-btn:disabled {
+  opacity: 0.45;
+  cursor: wait;
+}
+
+.utsav-sticker-resize-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 6px 8px;
+  margin-bottom: 6px;
+  border-radius: 10px;
+  background: rgba(255, 183, 3, 0.12);
+  border: 1px solid rgba(255, 183, 3, 0.35);
+}
+
+.utsav-searchbar {
+  --background: #23103a;
+  --color: #ffffff;
+  --placeholder-color: #bfa6df;
+  --icon-color: #ffb703;
+  --border-radius: 12px;
+  padding: 2px 6px 6px;
+}
+
+.utsav-card-wishers-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 9.5px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.35);
+  color: #ffe59e;
+  margin-bottom: 4px;
+}
+
+.utsav-card-mini-avatars {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.utsav-card-mini-avatars span {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1.5px solid #ffd166;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.utsav-wishers-panel {
+  margin: 4px 14px 8px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: #210e36;
+  border: 1px solid rgba(255, 183, 3, 0.25);
+}
+
+.utsav-wishers-panel-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: #ffe59e;
+  margin-bottom: 8px;
+}
+
+.utsav-wishers-list {
+  display: flex;
+  gap: 10px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+}
+
+.utsav-wisher-chip-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-width: 64px;
+}
+
+.utsav-wisher-thumb-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 2px dashed #ffb703;
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffe59e;
+  font-size: 20px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0;
+  cursor: pointer;
+}
+
+.utsav-wisher-thumb-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.utsav-wisher-name {
+  font-size: 10.5px;
+  color: #f3e8ff;
+  max-width: 68px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.utsav-wisher-role {
+  font-size: 9px;
+  color: #ffd166;
+  max-width: 68px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.utsav-wisher-order-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.utsav-order-btn {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  padding: 0;
+  cursor: pointer;
+}
+
+.utsav-order-btn:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.utsav-style-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 2px 2px;
+}
+
+.utsav-palette-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+}
+
+.utsav-swatch-btn {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  padding: 0;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.utsav-swatch-btn.is-active {
+  border-color: #ffffff;
+  box-shadow: 0 0 0 2px #ffb703;
+}
+
+.utsav-quick-toggles {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.utsav-font-btn {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 183, 3, 0.4);
+  color: #ffe59e;
+  border-radius: 8px;
+  padding: 4px 7px;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.utsav-wisher-remove-btn {
+  position: absolute;
+  top: -4px;
+  right: 2px;
+  background: transparent;
+  border: none;
+  color: #ff6b6b;
+  font-size: 16px;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* ==================== ADMOB BANNER SLOTS ==================== */
+.utsav-admob-slot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background: linear-gradient(120deg, #1f1633, #2b1d45);
+  border: 1px solid rgba(255, 183, 3, 0.35);
+  padding: 8px 12px;
+  color: #fff6e5;
+}
+
+.utsav-admob-slot.is-inline-card {
+  border-radius: 12px;
+}
+
+.utsav-admob-slot.is-docked-banner {
+  margin: 6px 12px 12px;
+  border-radius: 10px;
+}
+
+.utsav-admob-slot.is-compact {
+  padding: 6px 10px;
+}
+
+.utsav-admob-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.utsav-ad-tag {
+  font-size: 10px;
+  flex-shrink: 0;
+}
+
+.utsav-admob-text {
+  min-width: 0;
+}
+
+.utsav-admob-title {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #ffe59e;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.utsav-admob-sub {
+  font-size: 10px;
+  color: #cbb6e2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.utsav-admob-icon {
+  font-size: 18px;
+  color: #ffb703;
+  flex-shrink: 0;
+}
